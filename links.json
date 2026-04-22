@@ -1,0 +1,128 @@
+{
+  "title": "Home",
+  "description": "Main categories",
+  "items": [
+    {
+      "title": "YouTube",
+      "description": "Videos and subscriptions",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "title": "Google",
+      "description": "Search the web",
+      "url": "https://www.google.com/"
+    },
+    {
+      "title": "Movies and TV",
+      "description": "Language and platform picks",
+      "items": [
+        {
+          "title": "Hindi Movies",
+          "description": "Hindi films online",
+          "items": [
+            {
+              "title": "Einthusan",
+              "description": "Hindi movies online",
+              "url": "https://einthusan.tv/intro/"
+            },
+            {
+              "title": "WatchFilmy",
+              "description": "Hindi films streaming",
+              "url": "https://www.watchfilmy.to/"
+            },
+            {
+              "title": "DesiCinemas",
+              "description": "Hindi movies",
+              "url": "https://desicinemas.pk/"
+            }
+          ]
+        },
+        {
+          "title": "Hindi TV Series",
+          "description": "Hindi web series and shows",
+          "items": [
+            {
+              "title": "DesiRulez TV",
+              "description": "Hindi TV series",
+              "url": "https://desiruleztv.se/"
+            },
+            {
+              "title": "HindiLinks4u",
+              "description": "Hindi web series",
+              "url": "https://hindilinks4u.design/genre/web-series/"
+            }
+          ]
+        },
+        {
+          "title": "English Movies",
+          "description": "English films streaming",
+          "items": [
+            {
+              "title": "MultiMovies",
+              "description": "English movies",
+              "url": "https://multimovies.fyi/"
+            },
+            {
+              "title": "SolarMovie",
+              "description": "Free movie streaming",
+              "url": "https://solarmovienet.com/home-fmovies/"
+            },
+            {
+              "title": "Movie4K",
+              "description": "Movies in 4K",
+              "url": "https://ww1.lat/movie4kto/"
+            }
+          ]
+        },
+        {
+          "title": "Cartoons",
+          "description": "Animated shows",
+          "items": [
+            {
+              "title": "KimCartoon",
+              "description": "Cartoons online",
+              "url": "https://kimcartoon.si/kimcartoon.me"
+            }
+          ]
+        },
+        {
+          "title": "Anime",
+          "description": "Anime streaming",
+          "items": [
+            {
+              "title": "Anikai",
+              "description": "Anime online",
+              "url": "https://anikai.to/home"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "description": "AI assistants",
+      "items": [
+        {
+          "title": "ChatGPT",
+          "description": "OpenAI assistant",
+          "url": "https://chat.openai.com/"
+        },
+        {
+          "title": "Grok",
+          "description": "xAI assistant",
+          "url": "https://grok.com/"
+        },
+        {
+          "title": "Gemini",
+          "description": "Google AI assistant",
+          "url": "https://gemini.google.com/"
+        },
+        {
+          "title": "Claude",
+          "description": "Anthropic AI assistant",
+          "url": "https://claude.ai/"
+        }
+      ]
+    }
+  ]
+}

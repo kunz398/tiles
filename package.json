@@ -1,0 +1,13 @@
+{
+  "name": "tiles-home",
+  "version": "1.0.0",
+  "description": "Fullscreen tile launcher",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --no-sandbox"
+  },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "lucide": "^1.8.0"
+  }
+}

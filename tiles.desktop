@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Tiles Home
+Comment=Fullscreen tile launcher
+Exec=/home/kunz/tiles/start.sh
+X-GNOME-Autostart-enabled=true

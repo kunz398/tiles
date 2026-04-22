@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Tiles</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="node_modules/lucide/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="left-group">
+        <button id="backBtn" class="back-btn" aria-label="Go back" hidden>
+          <i data-lucide="chevron-left"></i> Back
+        </button>
+        <div>
+          <h1 id="pageTitle">Home</h1>
+          <p id="pageSubtitle">Pick a tile</p>
+        </div>
+      </div>
+      <div class="right-group">
+        <div class="search-wrap">
+          <i data-lucide="search" class="search-icon"></i>
+          <input id="searchInput" class="search-bar" type="search" placeholder="Search tiles…" autocomplete="off" />
+        </div>
+        <button id="reloadBtn" class="ghost-btn" title="Reload links">
+          <i data-lucide="refresh-cw"></i> Reload
+        </button>
+        <button id="themeToggle" class="ghost-btn icon-only" title="Toggle dark/light mode" aria-label="Toggle dark/light mode">
+          <i data-lucide="moon"></i>
+        </button>
+        <button id="minimizeBtn" class="ghost-btn icon-only" title="Minimise" aria-label="Minimise">
+          <i data-lucide="minus"></i>
+        </button>
+        <button id="maximizeBtn" class="ghost-btn icon-only" title="Toggle fullscreen" aria-label="Toggle fullscreen">
+          <i data-lucide="maximize-2"></i>
+        </button>
+        <div class="browser-picker">
+          <label class="browser-opt" title="Open in Firefox">
+            <input type="radio" name="browser" value="firefox" />
+            Firefox
+          </label>
+          <label class="browser-opt" title="Open in Chrome">
+            <input type="radio" name="browser" value="chrome" />
+            Chrome
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <section id="tileGrid" class="tile-grid" aria-live="polite"></section>
+
+    <footer class="hint">
+      <!-- Edit <code>links.json</code> to add/remove tiles.
+      <span class="hint-sep">·</span> -->
+      <kbd>Ctrl Alt Home</kbd> return to Tiles
+      <span class="hint-sep">·</span>
+      <kbd>Ctrl Q</kbd> to exit
+    </footer>
+  </main>
+
+  <template id="tileTemplate">
+    <button class="tile" type="button">
+      <span class="tile-title"></span>
+      <span class="tile-desc"></span>
+      <span class="tile-meta"></span>
+    </button>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
